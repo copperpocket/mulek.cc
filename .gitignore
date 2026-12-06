@@ -29,3 +29,6 @@ deploy.sh
 
 # raw pet photos waiting for scripts/pet-photos.mjs (they may hold location data)
 photos-inbox/
+
+# session handoff notes, never committed
+/HANDOFF.md

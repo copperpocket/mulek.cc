@@ -6,6 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - **Pushing to `master` deploys to production.** A Dokploy instance rebuilds mulek.cc whenever `master` changes. Day-to-day work happens on `dev`, which gets merged into `master` through PRs. PRs use `.github/pull_request_template.md`: a plain-English title naming the biggest changes, then what's in the release, the commit list, and an after-deploy checklist. Merge with "Create a merge commit".
 - **Don't commit, branch, or push unless the user explicitly asks.** Leave changes in the working tree.
+- **The Minecraft server site (mc.mulek.cc) is a separate repo**, `mc.mulek.cc` next to this one, with its own CLAUDE.md and ROADMAP.md. Work on it there, not here.
 - **`ROADMAP.md` is the running improvement list.** Check items off, or add new ones, as part of the same change.
 - **Commit messages use Conventional Commits:** `type(scope): short description`, where type is `feat`, `fix`, `docs`, `style`, `refactor`, `test` or `chore`. See `.git-commit-template.txt`.
 - **Stage the exact files for each commit.** Never commit a `HANDOFF.md` or `public/images/temp/`.
