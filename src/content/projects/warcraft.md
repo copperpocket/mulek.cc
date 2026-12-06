@@ -4,6 +4,7 @@ description: "A private Wrath of the Lich King server built on AzerothCore, with
 pubDate: 2025-10-19
 category: "Games"
 tags: ["AzerothCore", "C++"]
+url: "https://wow.mulek.cc"
 image: "/images/projects/warcraft.png"
 ---
 
@@ -12,7 +13,7 @@ image: "/images/projects/warcraft.png"
 ## What it is
 
 - **Game:** Wrath of the Lich King 3.3.5a, on AzerothCore, an open-source framework that recreates the original game.
-- **Who it's for:** invite-only. To join, use the [contact page](/contact) and I'll send you an invite and set up your account.
+- **Who it's for:** invite-only. To join, request an account on the server's site, [wow.mulek.cc](https://wow.mulek.cc), which also has the join guide, recommended addons, and rules.
 - **Playerbots:** AI-controlled characters who join groups and raids, level alongside players, fill missing roles like tank or healer, and take part in PvP.
 - **Custom work:** my own client addons and server modules, described below.
 - **Status:** running.

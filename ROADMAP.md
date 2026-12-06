@@ -75,4 +75,5 @@ A running list of improvements for mulek.cc. Check items off as they land, and a
 - [ ] Downloadable résumé, plus certifications and skills on About
 - [ ] Live homelab status widget (uptime, Grafana stats)
 - [x] Build the Minecraft server site: live at https://mc.mulek.cc since 2026-12-06, from its own repo `mc.mulek.cc` (its ROADMAP.md tracks the rest: photos for the join guide, role requests, Quackshire's address)
+- [x] Link wow.mulek.cc (the Duckcraft site, repo `wow.mulek.cc`, live 2026-12-06) from the Duckcraft write-up
 - [ ] Link mc.mulek.cc from the Quackshire write-up's intro (and maybe a Featherlands mention)
