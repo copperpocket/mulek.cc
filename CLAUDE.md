@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - **Pushing to `master` deploys to production.** A Dokploy instance rebuilds mulek.cc whenever `master` changes. Day-to-day work happens on `dev`, which gets merged into `master` through PRs. PRs use `.github/pull_request_template.md`: a plain-English title naming the biggest changes, then what's in the release, the commit list, and an after-deploy checklist. Merge with "Create a merge commit".
 - **Don't commit, branch, or push unless the user explicitly asks.** Leave changes in the working tree.
-- **The Minecraft server site (mc.mulek.cc) is a separate repo**, `mc.mulek.cc` next to this one, with its own CLAUDE.md and ROADMAP.md. Work on it there, not here.
+- **The game server sites are separate repos** next to this one, each with its own CLAUDE.md and ROADMAP.md: `mc.mulek.cc` (Minecraft, deploys from `master`) and `wow.mulek.cc` (Duckcraft, deploys from `main`). Work on them there, not here. The project write-ups (`quackshire`, `warcraft`) link to them.
 - **`ROADMAP.md` is the running improvement list.** Check items off, or add new ones, as part of the same change.
 - **Commit messages use Conventional Commits:** `type(scope): short description`, where type is `feat`, `fix`, `docs`, `style`, `refactor`, `test` or `chore`. See `.git-commit-template.txt`.
 - **Stage the exact files for each commit.** Never commit a `HANDOFF.md` or `public/images/temp/`.
@@ -23,7 +23,7 @@ yarn start      # runs dist/server/entry.mjs
 yarn preview
 ```
 
-There is no test suite, linter, or formatter configured. Restart the dev server after renaming or deleting files or changing the content schema, or it serves 500 errors from a stale cache.
+If `yarn` isn't on PATH (it isn't on `mm-main`), `npx --yes yarn@1 <cmd>` works, and `node node_modules/astro/astro.js dev` starts the dev server. There is no test suite, linter, or formatter configured. Restart the dev server after renaming or deleting files or changing the content schema, or it serves 500 errors from a stale cache.
 
 ## Environment
 
