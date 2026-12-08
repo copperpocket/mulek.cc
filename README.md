@@ -5,7 +5,7 @@ Designed to be clean, fast, and easy to maintain.
 
 ## ✨ Overview
 
-**mulek.cc** is a personal portfolio and blog showcasing open-source projects and development work.  
+**mulek.cc** is a personal portfolio showcasing open-source projects and development work.  
 It focuses on simplicity and performance — using Astro’s component-based architecture, server-rendered on Node, to keep things lightweight.
 
 This site serves as both a home for documentation and a hub for ongoing experiments in design, infrastructure, and automation.
@@ -14,7 +14,7 @@ This site serves as both a home for documentation and a hub for ongoing experime
 
 - [Astro](https://astro.build) — Web framework, server-rendered via the [`@astrojs/node`](https://docs.astro.build/en/guides/integrations-guide/node/) adapter (standalone mode)  
 - [Tailwind CSS](https://tailwindcss.com) — Utility-first styling  
-- Markdown-based content collections for blog posts and projects  
+- Markdown-based content collection for project write-ups  
 - [Nodemailer](https://nodemailer.com) + [hCaptcha](https://www.hcaptcha.com) — Contact form API  
 
 ## 🧩 Project Structure
@@ -26,7 +26,7 @@ This site serves as both a home for documentation and a hub for ongoing experime
 ├── src/
 │   ├── components/   # UI components
 │   ├── config/       # Site settings (links, sky)
-│   ├── content/      # Markdown blog posts & projects + collection schema
+│   ├── content/      # Markdown project write-ups + collection schema
 │   ├── data/         # Generated data (the pet photo list)
 │   ├── layouts/      # Page layouts
 │   ├── pages/        # Routes, including the /api/contact endpoint

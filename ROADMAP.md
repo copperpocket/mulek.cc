@@ -69,18 +69,13 @@ A running list of improvements for mulek.cc. Check items off as they land, and a
 ## Content
 
 - [x] Draw a real homelab network diagram for the Homelab Overview (every write-up already follows the same four-part structure)
-- [x] "How this site deploys" write-up (Astro, Docker, Dokploy, auto-deploy from `master`)
-- [ ] Blog features: cover images, reading time, tag pages, next/previous links, consistent date format
+- [x] "How this site deploys" write-up (Astro, Docker, Dokploy, auto-deploy from `main`)
 - [ ] `/uses` page (hardware, homelab stack, tools) and `/now` page
 - [ ] Downloadable résumé, plus certifications and skills on About
 - [ ] Live homelab status widget (uptime, Grafana stats)
-- [ ] Build the Quackshire server site (a friendly sub-site such as minecraft.mulek.cc) from scratch: how to join, with a written guide plus photos or a video (installing the client, adding the server), a whitelist and role request page, and a simple identity (a small logo or color theme); then link it from the Quackshire write-up's intro
-
-## Homelab
-
-- [ ] Optional: CrowdSec on the VPS, watching the Traefik, Postfix and SSH logs with a firewall bouncer (the home copy was removed in October 2026 because the exposed front door is the VPS, not the home network)
-- [x] Keep the LXCs and VMs up to date: automatic security updates, regular updates from each OS's own repos, a daily report of pending updates pushed to Uptime Kuma, a weekly digest email, and a snapshot-first update command
-- [ ] Next up: move Frigate off Debian 11, which no longer gets security updates, by rebuilding it on a current Debian release with its config, recordings path and Coral access carried over
-- [ ] Extend the update report to the VPS, major versions and apps outside apt, and bring the VPS into automatic security updates
-- [ ] Decide how vendor apps, the Proxmox host, and Mailcow take regular updates; they stay manual for now, listed in the weekly report, with the snapshot-first command for containers and VMs
-- [ ] Fix the Proxmox host hanging on reboot: set BIOS Power Supply Idle Control to Typical Current Idle at the next basement visit, and photograph the screen if it hangs again
+- [x] Build the Minecraft server site: live at https://mc.mulek.cc since 2026-12-06, from its own repo `mc.mulek.cc` (its ROADMAP.md tracks the rest: photos for the join guide, role requests, Quackshire's address)
+- [x] Link wow.mulek.cc (the Duckcraft site, repo `wow.mulek.cc`, live 2026-12-06) from the Duckcraft write-up
+- [x] Link mc.mulek.cc from the Quackshire write-up; the live-site button on every write-up now names the site ("Visit mc.mulek.cc ↗") instead of "View Live"
+- [x] Removed the blog (December 2026): seven AI-written dev logs added little and made the site look thin. Old `/blog` URLs redirect with a 301 (the index to Projects, the dev logs to the site's own write-up), and the RSS feed and sitemap list projects only. Bring it back only with a clear purpose, and with posts written by Michael and edited by AI, not written by AI
+- [x] All three sites (mulek.cc, mc.mulek.cc, wow.mulek.cc) use the same workflow: `main` deploys, work happens on `dev`, and releases go out as `dev` → `main` PRs from the same template. `master` was renamed to `main` here and in mc.mulek.cc (December 2026)
+- [ ] Link the game sites (mc.mulek.cc, wow.mulek.cc) from the home page, for example a small "Game servers" strip near the Current Project card, once at least one server can be joined from outside

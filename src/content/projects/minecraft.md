@@ -4,6 +4,7 @@ description: "A private Minecraft server that hosts builds from my friends and f
 pubDate: 2025-10-15
 category: "Games"
 tags: ["Java", "PaperMC"]
+url: "https://mc.mulek.cc"
 github: "https://github.com/copperpocket/quackshire"
 image: "/images/projects/minecraft.png"
 ---
@@ -13,7 +14,7 @@ image: "/images/projects/minecraft.png"
 ## What it is
 
 - **Game:** Minecraft, survival. The main world began as a creative build and is now survival. It uses server-side plugins only, so nobody has to install client mods. The plugins cover quality-of-life tools, build protections, and light role-based permissions.
-- **Who it's for:** friends and family only, by whitelist.
+- **Who it's for:** friends and family only, by whitelist. To join, request whitelisting on the server's site, [mc.mulek.cc](https://mc.mulek.cc), which also has the join guide and rules.
 - **How you join:** by name, `mc.mulek.cc`, with no IP address or port number to remember.
 - **Status:** running.
 
@@ -35,4 +36,4 @@ Its container is backed up every night with the rest of my services, so the worl
 
 ## Next
 
-A small server site is planned, with a guide to joining, a page to request whitelisting, and a role such as builder or moderator, and server news. This page will link to it once it exists.
+The server site at [mc.mulek.cc](https://mc.mulek.cc) is live. Next is opening the server to players outside my network, which waits on a static IP address for my home connection.
