@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Deployment and git workflow
 
-- **Pushing to `master` deploys to production.** A Dokploy instance rebuilds mulek.cc whenever `master` changes. Day-to-day work happens on `dev`, which gets merged into `master` through PRs. PRs use `.github/pull_request_template.md`: a plain-English title naming the biggest changes, then what's in the release, the commit list, and an after-deploy checklist. Merge with "Create a merge commit".
+- **Pushing to `main` deploys to production.** A Dokploy instance rebuilds mulek.cc whenever `main` changes. **Work on `dev`; only `main` deploys.** Day-to-day work happens on `dev`. When a round of changes is ready, it goes to `main` through a PR from `dev`, and merging that PR is what deploys. PRs use `.github/pull_request_template.md`: a plain-English title naming the biggest changes, then what's in the release, the commit list, and an after-deploy checklist. Merge with "Create a merge commit". All three sites (`mulek.cc`, `mc.mulek.cc`, `wow.mulek.cc`) work this way.
 - **Don't commit, branch, or push unless the user explicitly asks.** Leave changes in the working tree.
-- **The game server sites are separate repos** next to this one, each with its own CLAUDE.md and ROADMAP.md: `mc.mulek.cc` (Minecraft, deploys from `master`) and `wow.mulek.cc` (Duckcraft, deploys from `main`). Work on them there, not here. The project write-ups (`quackshire`, `warcraft`) link to them.
+- **The game server sites are separate repos** next to this one, each with its own CLAUDE.md and ROADMAP.md: `mc.mulek.cc` (Minecraft) and `wow.mulek.cc` (Duckcraft), both with the same `dev` → `main` workflow. Work on them there, not here. The project write-ups (`quackshire`, `warcraft`) link to them.
 - **`ROADMAP.md` is the running improvement list.** Check items off, or add new ones, as part of the same change.
 - **Commit messages use Conventional Commits:** `type(scope): short description`, where type is `feat`, `fix`, `docs`, `style`, `refactor`, `test` or `chore`. See `.git-commit-template.txt`.
 - **Stage the exact files for each commit.** Never commit a `HANDOFF.md` or `public/images/temp/`.

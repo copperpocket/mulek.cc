@@ -149,7 +149,7 @@ A small container at home acts as the doorway. It advertises single hosts from t
 
 Almost everything runs at home. The VPS handles the pieces that face the internet or need to stay up when my home network is down: the public reverse proxy, the public mail relay, the Headscale server for remote access, and this site. Keeping them there keeps the exposed edge away from the lab.
 
-The site deploys itself. Pushing to the `master` branch on GitHub makes Dokploy rebuild and redeploy it.
+The site deploys itself. Pushing to the `main` branch on GitHub makes Dokploy rebuild and redeploy it.
 
 ## More from the lab
 
