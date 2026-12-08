@@ -14,6 +14,9 @@ const { project } = Astro.props;
 
 const { Content } = await render(project);
 const { title, description, category, tags, url, github, image } = project.data;
+
+// The live link names the site it goes to, so it reads as a destination, not a generic button
+const urlHost = url ? new URL(url).hostname.replace(/^www\./, "") : null;
 ---
 
 <MainLayout title={`${title} - mulek.cc`} description={description} image={image} type="article">
@@ -44,7 +47,7 @@ const { title, description, category, tags, url, github, image } = project.data;
           <div class="flex flex-wrap justify-center gap-4 mt-8">
             {url && (
               <a href={url} target="_blank" rel="noopener noreferrer" class="px-6 py-2 bg-accent text-on-accent font-semibold rounded-lg hover:bg-highlight transition">
-                View Live
+                Visit {urlHost} <span aria-hidden="true">&nearr;</span>
               </a>
             )}
             {github && (
