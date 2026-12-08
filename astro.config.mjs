@@ -5,11 +5,16 @@ import tailwindcss from "@tailwindcss/vite";
 import node from "@astrojs/node";
 import { readdirSync } from "node:fs";
 
-// Old URLs, sent to their current home with a 301. Project write-ups used to be blog posts, and blog URLs
-// used to end in .md.
+// Old URLs, sent to their current home with a 301. The blog was removed in December 2026: its index goes to
+// Projects, and its dev logs (a record of changes to this site) go to the site's own write-up. Project write-ups
+// used to be blog posts, and blog URLs used to end in .md.
 const slugs = (dir) => readdirSync(new URL(`./src/content/${dir}`, import.meta.url)).filter((f) => f.endsWith(".md")).map((f) => f.slice(0, -3));
-const redirects = {};
-for (const slug of slugs("blog")) redirects[`/blog/${slug}.md`] = { status: 301, destination: `/blog/${slug}` };
+const redirects = { "/blog": { status: 301, destination: "/projects" } };
+for (let n = 1; n <= 7; n++) {
+  const slug = `dev-log-${String(n).padStart(2, "0")}`;
+  redirects[`/blog/${slug}`] = { status: 301, destination: "/projects/portfolio" };
+  redirects[`/blog/${slug}.md`] = { status: 301, destination: "/projects/portfolio" };
+}
 for (const slug of slugs("projects")) {
   redirects[`/blog/${slug}`] = { status: 301, destination: `/projects/${slug}` };
   redirects[`/blog/${slug}.md`] = { status: 301, destination: `/projects/${slug}` };

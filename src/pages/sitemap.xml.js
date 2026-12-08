@@ -3,20 +3,15 @@ import { getCollection } from "astro:content";
 export const prerender = true;
 
 // Pages that aren't generated from a content collection
-const staticPages = ["/", "/about", "/projects", "/blog", "/contact"];
+const staticPages = ["/", "/about", "/projects", "/contact"];
 
 export async function GET(context) {
-  const posts = (await getCollection("blog")).map((post) => ({
-    path: `/blog/${post.slug}`,
-    lastmod: post.data.pubDate,
-  }));
-
   const projects = (await getCollection("projects")).map((project) => ({
     path: `/projects/${project.slug}`,
     lastmod: project.data.pubDate,
   }));
 
-  const entries = [...staticPages.map((path) => ({ path })), ...projects, ...posts]
+  const entries = [...staticPages.map((path) => ({ path })), ...projects]
     .map(({ path, lastmod }) => {
       const loc = `<loc>${new URL(path, context.site).href}</loc>`;
       const date = lastmod ? `<lastmod>${lastmod.toISOString().slice(0, 10)}</lastmod>` : "";

@@ -70,10 +70,11 @@ A running list of improvements for mulek.cc. Check items off as they land, and a
 
 - [x] Draw a real homelab network diagram for the Homelab Overview (every write-up already follows the same four-part structure)
 - [x] "How this site deploys" write-up (Astro, Docker, Dokploy, auto-deploy from `master`)
-- [ ] Blog features: cover images, reading time, tag pages, next/previous links, consistent date format
 - [ ] `/uses` page (hardware, homelab stack, tools) and `/now` page
 - [ ] Downloadable résumé, plus certifications and skills on About
 - [ ] Live homelab status widget (uptime, Grafana stats)
 - [x] Build the Minecraft server site: live at https://mc.mulek.cc since 2026-12-06, from its own repo `mc.mulek.cc` (its ROADMAP.md tracks the rest: photos for the join guide, role requests, Quackshire's address)
 - [x] Link wow.mulek.cc (the Duckcraft site, repo `wow.mulek.cc`, live 2026-12-06) from the Duckcraft write-up
 - [x] Link mc.mulek.cc from the Quackshire write-up; the live-site button on every write-up now names the site ("Visit mc.mulek.cc ↗") instead of "View Live"
+- [x] Removed the blog (December 2026): seven AI-written dev logs added little and made the site look thin. Old `/blog` URLs redirect with a 301 (the index to Projects, the dev logs to the site's own write-up), and the RSS feed and sitemap list projects only. Bring it back only with a clear purpose, and with posts written by Michael and edited by AI, not written by AI
+- [ ] Link the game sites (mc.mulek.cc, wow.mulek.cc) from the home page, for example a small "Game servers" strip near the Current Project card, once at least one server can be joined from outside

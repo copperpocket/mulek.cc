@@ -14,9 +14,9 @@ This site, [mulek.cc](https://mulek.cc), is my personal portfolio and the place 
 
 ## What it is
 
-- **Pages:** a home page, About, Projects, Blog, and Contact, all sharing one layout.
+- **Pages:** a home page, About, Projects, and Contact, all sharing one layout.
 - **Look:** a dark-first theme with a light option, and a starfield background with twinkling stars, comets, constellations, and nebulas. The home page adds a synthwave grid and a setting sun.
-- **Content:** projects and blog posts are plain Markdown files, and the site builds the pages, the RSS feed, and the sitemap from them.
+- **Content:** project write-ups are plain Markdown files, and the site builds the pages, the RSS feed, and the sitemap from them.
 - **Contact form:** protected by hCaptcha, rate-limited per visitor, and sent through SMTP. It's the only part that runs on a server.
 - **Open source:** the code is public at [github.com/copperpocket/mulek.cc](https://github.com/copperpocket/mulek.cc) and MIT licensed. The text and images are not.
 - **Status:** live, and still changing.
